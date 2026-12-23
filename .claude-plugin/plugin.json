@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-cmm-inspection",
+  "description": "Sinbo Precision CMM inspection planning skill: 12-point inspection screen, IN-01..IN-14 rule book, FAI / sampling (ANSI Z1.4) and gauge-uncertainty calculators.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-cmm-inspection-skill",
+  "license": "MIT",
+  "keywords": ["cmm", "inspection", "first-article", "sampling", "gauge", "quality", "metrology"]
+}
